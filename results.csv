@@ -1,0 +1,31 @@
+﻿type,sentence,correction,passed
+mistake,Ich habe gestern nach Hause gegangen.,Ich habe gestern nach Hause gegangen. -> Ich bin gestern nach Hause gegangen.,True
+mistake,"Ich bleibe zu Hause, weil ich bin krank.",weil ich bin krank -> weil ich krank bin,True
+mistake,Morgen ich gehe zum Arzt.,Morgen ich gehe zum Arzt. -> Morgen gehe ich zum Arzt.,True
+mistake,Ich helfe meinen Bruder.,Ich helfe meinen Bruder -> Ich helfe meinem Bruder,True
+mistake,Ich habe ein Termin um neun Uhr.,Ich habe ein Termin -> Ich habe einen Termin,True
+mistake,Ich warte auf dem Bus.,Ich warte auf dem Bus. -> Ich warte auf den Bus.,True
+mistake,Ich interessiere mich an Musik.,Ich interessiere mich an Musik -> Ich interessiere mich für Musik,True
+mistake,Ich möchte zu kaufen ein Auto.,Ich möchte zu kaufen ein Auto. -> Ich möchte ein Auto kaufen.,True
+mistake,Die Kind spielt im Garten.,Die Kind -> Das Kind,True
+mistake,Ich fahre mit der Zug nach Berlin.,mit der Zug -> mit dem Zug,True
+mistake,Ich aufstehe um sieben Uhr.,Ich aufstehe um sieben Uhr. -> Ich stehe um sieben Uhr auf.,True
+mistake,Er hat mich gestern angeruft.,angeruft -> angerufen,True
+mistake,Ich habe zwei Kind.,Ich habe zwei Kind. -> Ich habe zwei Kinder.,True
+mistake,Ich wohne in eine kleine Wohnung.,in eine kleine Wohnung -> in einer kleinen Wohnung,True
+mistake,"Wenn ich war ein Kind, habe ich viel Fußball gespielt.",Wenn ich war ein Kind -> Wenn ich ein Kind war,False
+mistake,Ich bin älter wie mein Bruder.,älter wie mein Bruder -> älter als mein Bruder,True
+mistake,Das ist ein gutes Idee.,Das ist ein gutes Idee. -> Das ist eine gute Idee.; ein gutes Idee -> eine gute Idee,True
+mistake,"Ich weiß nicht, wo ist der Bahnhof.","Ich weiß nicht, wo ist der Bahnhof. -> Ich weiß nicht, wo der Bahnhof ist.",True
+mistake,Ich komme aus die Türkei.,aus die Türkei -> aus der Türkei,True
+mistake,"Sie hat gesagt, dass sie kommt nicht.",dass sie kommt nicht -> dass sie nicht kommt,True
+correct,Ich bin gestern mit dem Fahrrad zur Arbeit gefahren.,no correction,True
+correct,"Weil ich krank bin, bleibe ich heute zu Hause.",no correction,True
+correct,Ich habe mich sehr über dein Geschenk gefreut.,no correction,True
+correct,"Ich weiß nicht, ob er heute kommt.",no correction,True
+correct,Meine Schwester wohnt seit drei Jahren in der Schweiz.,no correction,True
+correct,"Als ich klein war, hatte ich einen Hund.",no correction,True
+correct,Ich stelle die Flasche auf den Tisch.,no correction,True
+correct,Kannst du mir bitte helfen?,no correction,True
+correct,Am Wochenende treffe ich mich mit meinen Freunden.,no correction,True
+correct,Ich würde gern mehr Zeit haben.,no correction,True
