@@ -21,7 +21,6 @@ The level at the top right goes from A1 (beginner) to C1 (advanced). It sets how
 Speak or type your answer. The tutor replies aloud and asks something back. Corrections appear in red in the margin, each with a short reason, and new words are shown there too.
 
 If you don't understand something, click a word to see its meaning, or click **Translate** for the whole message.
-![Screenshot of a conversation](screenshot.png)
 
 
 
