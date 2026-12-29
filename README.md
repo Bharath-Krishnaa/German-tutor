@@ -2,7 +2,29 @@
 
 A German teacher you can talk to. She holds a conversation by voice, shows your mistakes in the margin, and builds homework from the mistakes you made.
 
+## 1. Start page
+
+<img width="1464" height="812" alt="image" src="https://github.com/user-attachments/assets/5a26e709-67a7-448a-95e7-aaee150234b4" />
+
+Choose a situation, such as a doctor's visit, a job interview or the Bürgeramt, and the tutor starts the conversation in German. You can also ignore the topics and just start talking.
+
+Enter your name so that the tutor spells it correctly, because speech recognition often gets names wrong.
+
+## 2. Choose your level
+
+The level at the top right goes from A1 (beginner) to C1 (advanced). It sets how difficult the tutor's German is, in conversations, reading texts and homework.
+
+## 3. Have a conversation
+
 ![Screenshot of a conversation](screenshot.png)
+
+Speak or type your answer. The tutor replies aloud and asks something back. Corrections appear in red in the margin, each with a short reason, and new words are shown there too.
+
+If you don't understand something, click a word to see its meaning, or click **Translate** for the whole message.
+![Screenshot of a conversation](screenshot.png)
+
+
+
 
 ## What it does
 
