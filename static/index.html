@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Frau Klein, German tutor</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <h1>Frau Klein</h1>
+  <nav>
+    <button data-page="speak">Speak</button>
+    <button data-page="ask">Ask</button>
+    <button data-page="reading">Read</button>
+    <button data-page="homework">Homework</button>
+    <button data-page="progress">Progress</button>
+  </nav>
+  <label class="level">Your name <input type="text" id="name" maxlength="40"></label>
+  <label class="level">Level
+    <select id="level"><option>A1</option><option>A2</option><option>B1</option><option>B2</option><option>C1</option></select>
+  </label>
+</header>
+<p id="error" role="alert" hidden></p>
+<main id="main"></main>
+<script src="app.js"></script>
+</body>
+</html>
